@@ -8,7 +8,7 @@ I study Computer Science and Engineering at **East West University**, with a foc
 
 **“মোট বিল কত?”** *What’s the total on the bill?* Ask about a photo or PDF and the Android app looks for the line that supports its answer. If the evidence is weak, it asks you to double-check.
 
-For our four-person capstone, we fine-tuned **Gemma 3n E4B** with 4-bit QLoRA on a single NVIDIA T4. We assembled **30,399 records from nine sources** and tested handwriting recognition on 14 Bangla writers the model had never seen.
+Our four-person capstone team assembled **30,399 records from nine sources** and fine-tuned **Gemma 3n E4B** with 4-bit QLoRA on one NVIDIA T4. On 475 CORD receipt questions, the model scored **0.944 out of 1** for answer similarity (ANLS).
 
 **[Read the case study](./work/tinyvlm-bd.md)** · [Training notebooks](https://github.com/SabbiR00009/Capstone/tree/main/Notebooks) · [Android app](https://github.com/SabbiR00009/Capstone/tree/main/App/TinyVLMBD) · [Model weights](https://huggingface.co/sabbir00009/tinyvlm-bd-gguf)
 
@@ -22,7 +22,7 @@ I’m exploring whether a leaf disease classifier can recognize symptoms on a ne
 
 ### [Chinese Bazar](https://github.com/SabbiR00009/Chinese-Bazar) · E-commerce
 
-A storefront and seller dashboard for Bangladesh. I built checkout around two common problems, repeat submissions and customers competing for the last item. [See how the order checks work](./work/checkout.md).
+A storefront and seller dashboard for Bangladesh. I designed checkout to handle duplicate requests and prevent overselling when two customers try to buy the last item. [See how the order checks work](./work/checkout.md).
 
 `TypeScript` `React` `Cloudflare Workers` `D1`
 
